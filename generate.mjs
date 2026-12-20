@@ -25,7 +25,7 @@ const INK = "#120c0b", RED = "#c1121f", GOLD = "#f2b705", LIME = "#d4f53c", PINK
 const SANS = "'Helvetica Neue',Arial,sans-serif", MONO = "'SFMono-Regular',Menlo,Consolas,monospace";
 
 // Ulos-inspired band: repeating diamonds (red / gold / white) on black, like a woven border.
-function ulosBand(x, y, w, h = 18) {
+function ulosBand(x, y, w, h = 18) { return "";
   const cell = h, n = Math.ceil(w / cell);
   let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#000"/>`;
   for (let i = 0; i < n; i++) {
@@ -49,11 +49,10 @@ ${ulosBand(0, 312, 900)}
 <rect x="650" y="170" width="92" height="92" rx="18" fill="${BLUE}" transform="rotate(-14 696 216)"/>
 <path d="M790 170 Q860 170 860 240 L790 240 Q760 205 790 170Z" fill="${PINK}"/>
 <path d="M700 60 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z" fill="#fff"/>
-<text x="48" y="78" font-family="${MONO}" font-size="14" font-weight="700" letter-spacing="3" fill="${GOLD}">HORAS · ${year} WRAPPED · @${user.toUpperCase()}</text>
+<text x="48" y="78" font-family="${MONO}" font-size="14" font-weight="700" letter-spacing="3" fill="${GOLD}">${year} WRAPPED · @${user.toUpperCase()}</text>
 <text x="46" y="152" font-family="${SANS}" font-size="64" font-weight="900" fill="#f5efe6">Rivael H.</text>
 <text x="46" y="222" font-family="${SANS}" font-size="64" font-weight="900" fill="${LIME}">${year} Wrapped</text>
-<text x="48" y="262" font-family="${SANS}" font-size="20" fill="#f5efe6">Backend-focused full-stack · Go × Next.js · Anak Toba</text>
-<text x="48" y="290" font-family="${MONO}" font-size="13" fill="#a99f94">Manurung · Sumatera Utara · Danau Toba</text>
+<text x="48" y="262" font-family="${SANS}" font-size="20" fill="#f5efe6">Backend-focused full-stack · Go × Next.js</text>
 `, `${user} ${year} Wrapped`);
 
 // ---------- wrapped cards ----------
