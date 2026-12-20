@@ -3,16 +3,14 @@ import fs from "node:fs";
 const U = "RivaelManurung";
 const SANS = "'Helvetica Neue',Arial,sans-serif", MONO = "'SFMono-Regular',Menlo,Consolas,monospace";
 const P = [
-  ["HRIS-Payroll", "PL/pgSQL", "Sistem HRIS dan penggajian karyawan", "#d4f53c", "#000"],
-  ["sistem-kas-gereja", "TypeScript", "Pencatatan kas gereja", "#ff6fae", "#000"],
-  ["DigitalLetter", "TypeScript", "Pengelolaan surat digital", "#b9a4ff", "#000"],
-  ["service_nusantara", "Go", "Backend service dengan Go", "#ff6a2b", "#000"],
-  ["LMS", "TypeScript", "Learning management system", "#2b2bff", "#fff"],
-  ["portofolio-rivael", "TypeScript", "Portofolio pribadi", "#f5efe6", "#000"],
+  ["DigitalLetter", "TypeScript", "Pengelolaan surat digital", "#d4f53c", "#000"],
+  ["HRIS-Payroll", "PL/pgSQL", "Sistem HRIS dan penggajian karyawan", "#ff6fae", "#000"],
+  ["Realtime-Chat-App-Laravel", "PHP", "Aplikasi chat realtime dengan Laravel", "#b9a4ff", "#000"],
+  ["SalesPermonanceDashboard", "TypeScript", "Dashboard performa penjualan", "#ff6a2b", "#000"],
 ];
 fs.mkdirSync("assets", { recursive: true });
 P.forEach(([name, lang, desc, bg, fg], i) => {
-  const size = name.length > 14 ? 33 : 44;
+  const size = name.length > 20 ? 26 : name.length > 14 ? 33 : 44;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190" role="img" aria-label="${name}"><title>${name}</title>
 <style>
 .a{opacity:0;animation:in .6s cubic-bezier(.2,.8,.2,1) ${0.1 + i * 0.12}s forwards}
